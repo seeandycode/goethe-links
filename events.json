@@ -1,6 +1,6 @@
 {
-"generated": "2026-11-30T22:37:59Z",
-"through": "2027-03-30",
+"generated": "2026-12-02T06:56:49Z",
+"through": "2027-04-01",
 "events": [
 {
 "c": "community",
@@ -135,6 +135,13 @@
 "l": "Roberto Clemente Community Academy"
 },
 {
+"c": "sports",
+"d": "2026-12-05",
+"s": "7th/8th Girls Basketball Game",
+"t": "14:00",
+"l": "Roberto Clemente Community Academy"
+},
+{
 "c": "ost",
 "d": "2026-12-07",
 "s": "Goethe – Chess Club (Tuition-Based Vendor)",
@@ -232,6 +239,12 @@
 {
 "c": "sports",
 "d": "2026-12-10",
+"s": "Spirit Squad Practice",
+"t": "14:45"
+},
+{
+"c": "sports",
+"d": "2026-12-10",
 "s": "7/8 Boys Basketball Practice",
 "t": "14:50"
 },
@@ -252,6 +265,13 @@
 "c": "sports",
 "d": "2026-12-12",
 "s": "7th/8th Girls Basketball Game",
+"l": "Roberto Clemente Community Academy"
+},
+{
+"c": "sports",
+"d": "2026-12-12",
+"s": "7th/8th Boys Basketball Game",
+"t": "13:00",
 "l": "Roberto Clemente Community Academy"
 },
 {
@@ -317,6 +337,12 @@
 "c": "ost",
 "d": "2026-12-17",
 "s": "Let's Play",
+"t": "14:45"
+},
+{
+"c": "sports",
+"d": "2026-12-17",
+"s": "Spirit Squad Practice",
 "t": "14:45"
 },
 {
@@ -442,6 +468,12 @@
 {
 "c": "sports",
 "d": "2027-01-07",
+"s": "Spirit Squad Practice",
+"t": "14:45"
+},
+{
+"c": "sports",
+"d": "2027-01-07",
 "s": "7/8 Boys Basketball Practice",
 "t": "14:50"
 },
@@ -456,11 +488,6 @@
 "d": "2027-01-09",
 "s": "7th/8th Girls Basketball Game",
 "l": "Roberto Clemente Community Academy"
-},
-{
-"c": "sports",
-"d": "2027-01-09",
-"s": "Cheer Competition (potential date)"
 },
 {
 "c": "sports",
@@ -519,6 +546,12 @@
 {
 "c": "sports",
 "d": "2027-01-14",
+"s": "Spirit Squad Practice",
+"t": "14:45"
+},
+{
+"c": "sports",
+"d": "2027-01-14",
 "s": "7/8 Boys Basketball Practice",
 "t": "14:50"
 },
@@ -549,9 +582,9 @@
 {
 "c": "sports",
 "d": "2027-01-16",
-"s": "7th/8th Girls Basketball Game",
-"t": "14:00",
-"l": "Roberto Clemente Community Academy"
+"s": "Cheer Competition",
+"t": "08:00",
+"l": "UIC Forum, James J. Stukel Towers, 1213 S Halsted St"
 },
 {
 "c": "ost",
@@ -563,12 +596,6 @@
 "c": "ost",
 "d": "2027-01-19",
 "s": "Beginning Choir",
-"t": "14:45"
-},
-{
-"c": "sports",
-"d": "2027-01-19",
-"s": "Spirit Squad Practice",
 "t": "14:45"
 },
 {
@@ -618,11 +645,6 @@
 "d": "2027-01-23",
 "s": "7th/8th Girls Basketball Game",
 "l": "Roberto Clemente Community Academy"
-},
-{
-"c": "sports",
-"d": "2027-01-23",
-"s": "Cheer Competition (potential date)"
 },
 {
 "c": "sports",
@@ -645,12 +667,6 @@
 {
 "c": "sports",
 "d": "2027-01-26",
-"s": "Spirit Squad Practice",
-"t": "14:45"
-},
-{
-"c": "sports",
-"d": "2027-01-26",
 "s": "5th/6th Boys Basketball Practice",
 "t": "14:50"
 },
@@ -698,18 +714,6 @@
 },
 {
 "c": "sports",
-"d": "2027-01-30",
-"s": "Cheer Competition (potential date)"
-},
-{
-"c": "sports",
-"d": "2027-01-30",
-"s": "7th/8th Boys Basketball Game",
-"t": "15:00",
-"l": "Roberto Clemente Community Academy"
-},
-{
-"c": "sports",
 "d": "2027-02-01",
 "s": "5th/6th Girls Basketball Practice",
 "t": "14:50"
@@ -724,12 +728,6 @@
 "c": "ost",
 "d": "2027-02-02",
 "s": "Beginning Choir",
-"t": "14:45"
-},
-{
-"c": "sports",
-"d": "2027-02-02",
-"s": "Spirit Squad Practice",
 "t": "14:45"
 },
 {
@@ -768,11 +766,6 @@
 },
 {
 "c": "sports",
-"d": "2027-02-06",
-"s": "Cheer Competition (potential date)"
-},
-{
-"c": "sports",
 "d": "2027-02-08",
 "s": "5th/6th Girls Basketball Practice",
 "t": "14:50"
@@ -793,12 +786,6 @@
 "c": "ost",
 "d": "2027-02-09",
 "s": "Beginning Choir",
-"t": "14:45"
-},
-{
-"c": "sports",
-"d": "2027-02-09",
-"s": "Spirit Squad Practice",
 "t": "14:45"
 },
 {
@@ -843,11 +830,6 @@
 "s": "5th/6th Girls Basketball Game"
 },
 {
-"c": "sports",
-"d": "2027-02-13",
-"s": "Cheer Competition (potential date)"
-},
-{
 "c": "ost",
 "d": "2027-02-16",
 "s": "Aventuras en Español",
@@ -857,12 +839,6 @@
 "c": "ost",
 "d": "2027-02-16",
 "s": "Beginning Choir",
-"t": "14:45"
-},
-{
-"c": "sports",
-"d": "2027-02-16",
-"s": "Spirit Squad Practice",
 "t": "14:45"
 },
 {
@@ -901,11 +877,6 @@
 },
 {
 "c": "sports",
-"d": "2027-02-20",
-"s": "Cheer Competition (potential date)"
-},
-{
-"c": "sports",
 "d": "2027-02-22",
 "s": "5th/6th Girls Basketball Practice",
 "t": "14:50"
@@ -920,12 +891,6 @@
 "c": "ost",
 "d": "2027-02-23",
 "s": "Beginning Choir",
-"t": "14:45"
-},
-{
-"c": "sports",
-"d": "2027-02-23",
-"s": "Spirit Squad Practice",
 "t": "14:45"
 },
 {
@@ -963,11 +928,6 @@
 "s": "5th/6th Girls Basketball Game"
 },
 {
-"c": "sports",
-"d": "2027-02-27",
-"s": "Cheer Competition (potential date)"
-},
-{
 "c": "ost",
 "d": "2027-03-02",
 "s": "Aventuras en Español",
@@ -984,11 +944,6 @@
 "d": "2027-03-03",
 "s": "Extra Band Practice",
 "t": "14:45"
-},
-{
-"c": "sports",
-"d": "2027-03-06",
-"s": "Cheer Competition (potential date)"
 },
 {
 "c": "ost",
@@ -1067,6 +1022,12 @@
 "c": "ost",
 "d": "2027-03-30",
 "s": "Beginning Choir",
+"t": "14:45"
+},
+{
+"c": "ost",
+"d": "2027-03-31",
+"s": "Extra Band Practice",
 "t": "14:45"
 }
 ]
