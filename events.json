@@ -1,30 +1,12 @@
 {
-"generated": "2026-12-02T06:56:49Z",
-"through": "2027-04-01",
+"generated": "2026-12-03T11:38:35Z",
+"through": "2027-04-02",
 "events": [
 {
 "c": "community",
 "d": "2026-11-23",
 "s": "Thanksgiving Break- No School",
 "e": "2026-11-27"
-},
-{
-"c": "ost",
-"d": "2026-11-25",
-"s": "Extra Band Practice",
-"t": "14:45"
-},
-{
-"c": "ost",
-"d": "2026-11-25",
-"s": "Math Scholars",
-"t": "14:45"
-},
-{
-"c": "ost",
-"d": "2026-11-25",
-"s": "Postcards from the Heart",
-"t": "14:45"
 },
 {
 "c": "ost",
@@ -132,13 +114,6 @@
 "c": "sports",
 "d": "2026-12-05",
 "s": "7th/8th Girls Basketball Game",
-"l": "Roberto Clemente Community Academy"
-},
-{
-"c": "sports",
-"d": "2026-12-05",
-"s": "7th/8th Girls Basketball Game",
-"t": "14:00",
 "l": "Roberto Clemente Community Academy"
 },
 {
@@ -270,8 +245,8 @@
 {
 "c": "sports",
 "d": "2026-12-12",
-"s": "7th/8th Boys Basketball Game",
-"t": "13:00",
+"s": "7th/8th Girls Basketball Game",
+"t": "14:00",
 "l": "Roberto Clemente Community Academy"
 },
 {
@@ -644,6 +619,13 @@
 "c": "sports",
 "d": "2027-01-23",
 "s": "7th/8th Girls Basketball Game",
+"l": "Roberto Clemente Community Academy"
+},
+{
+"c": "sports",
+"d": "2027-01-23",
+"s": "7th/8th Boys Basketball Game",
+"t": "11:00",
 "l": "Roberto Clemente Community Academy"
 },
 {
