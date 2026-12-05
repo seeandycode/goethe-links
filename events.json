@@ -1,13 +1,7 @@
 {
-"generated": "2026-12-04T18:01:00Z",
-"through": "2027-04-03",
+"generated": "2026-12-05T18:01:38Z",
+"through": "2027-04-04",
 "events": [
-{
-"c": "community",
-"d": "2026-11-23",
-"s": "Thanksgiving Break- No School",
-"e": "2026-11-27"
-},
 {
 "c": "ost",
 "d": "2026-11-30",
@@ -108,13 +102,6 @@
 "c": "sports",
 "d": "2026-12-05",
 "s": "7th/8th Girls Basketball Game",
-"l": "Roberto Clemente Community Academy"
-},
-{
-"c": "sports",
-"d": "2026-12-05",
-"s": "7th/8th Boys Basketball Game",
-"t": "13:00",
 "l": "Roberto Clemente Community Academy"
 },
 {
@@ -556,6 +543,20 @@
 "l": "UIC Forum, James J. Stukel Towers, 1213 S Halsted St"
 },
 {
+"c": "sports",
+"d": "2027-01-16",
+"s": "7th/8th Boys Basketball Game",
+"t": "13:00",
+"l": "Roberto Clemente Community Academy"
+},
+{
+"c": "sports",
+"d": "2027-01-16",
+"s": "7th/8th Girls Basketball Game",
+"t": "14:00",
+"l": "Roberto Clemente Community Academy"
+},
+{
 "c": "ost",
 "d": "2027-01-19",
 "s": "Aventuras en Español",
@@ -613,13 +614,6 @@
 "c": "sports",
 "d": "2027-01-23",
 "s": "7th/8th Girls Basketball Game",
-"l": "Roberto Clemente Community Academy"
-},
-{
-"c": "sports",
-"d": "2027-01-23",
-"s": "7th/8th Girls Basketball Game",
-"t": "12:00",
 "l": "Roberto Clemente Community Academy"
 },
 {
