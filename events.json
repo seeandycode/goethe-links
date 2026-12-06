@@ -1,6 +1,6 @@
 {
-"generated": "2026-12-05T18:01:38Z",
-"through": "2027-04-04",
+"generated": "2026-12-06T17:54:29Z",
+"through": "2027-04-05",
 "events": [
 {
 "c": "ost",
@@ -228,6 +228,13 @@
 "c": "sports",
 "d": "2026-12-12",
 "s": "7th/8th Girls Basketball Game",
+"l": "Roberto Clemente Community Academy"
+},
+{
+"c": "sports",
+"d": "2026-12-12",
+"s": "7th/8th Girls Basketball Game",
+"t": "14:00",
 "l": "Roberto Clemente Community Academy"
 },
 {
@@ -547,13 +554,6 @@
 "d": "2027-01-16",
 "s": "7th/8th Boys Basketball Game",
 "t": "13:00",
-"l": "Roberto Clemente Community Academy"
-},
-{
-"c": "sports",
-"d": "2027-01-16",
-"s": "7th/8th Girls Basketball Game",
-"t": "14:00",
 "l": "Roberto Clemente Community Academy"
 },
 {
@@ -999,6 +999,12 @@
 "d": "2027-03-31",
 "s": "Extra Band Practice",
 "t": "14:45"
+},
+{
+"c": "community",
+"d": "2027-04-05",
+"s": "FOGS General Meeting - 6:30pm Goethe Cafeteria",
+"t": "18:30"
 }
 ]
 }
