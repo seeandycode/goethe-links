@@ -1,37 +1,7 @@
 {
-"generated": "2026-12-08T21:23:28Z",
-"through": "2027-04-07",
+"generated": "2026-12-10T00:07:16Z",
+"through": "2027-04-08",
 "events": [
-{
-"c": "ost",
-"d": "2026-12-01",
-"s": "Aventuras en Español",
-"t": "14:45"
-},
-{
-"c": "ost",
-"d": "2026-12-01",
-"s": "Beginning Choir",
-"t": "14:45"
-},
-{
-"c": "ost",
-"d": "2026-12-01",
-"s": "PIANO/KEYBOARD (Tuition-Based Vendor)",
-"t": "14:45"
-},
-{
-"c": "sports",
-"d": "2026-12-01",
-"s": "Spirit Squad Practice",
-"t": "14:45"
-},
-{
-"c": "sports",
-"d": "2026-12-01",
-"s": "7/8 Boys Basketball Practice",
-"t": "14:50"
-},
 {
 "c": "ost",
 "d": "2026-12-02",
@@ -216,13 +186,6 @@
 "c": "sports",
 "d": "2026-12-12",
 "s": "7th/8th Girls Basketball Game",
-"l": "Roberto Clemente Community Academy"
-},
-{
-"c": "sports",
-"d": "2026-12-12",
-"s": "7th/8th Girls Basketball Game",
-"t": "14:00",
 "l": "Roberto Clemente Community Academy"
 },
 {
@@ -438,6 +401,13 @@
 "c": "sports",
 "d": "2027-01-09",
 "s": "7th/8th Girls Basketball Game",
+"l": "Roberto Clemente Community Academy"
+},
+{
+"c": "sports",
+"d": "2027-01-09",
+"s": "7th/8th Girls Basketball Game",
+"t": "12:00",
 "l": "Roberto Clemente Community Academy"
 },
 {
@@ -1011,6 +981,13 @@
 "d": "2027-04-07",
 "s": "Extra Band Practice",
 "t": "14:45"
+},
+{
+"c": "community",
+"d": "2027-04-08",
+"s": "LSC Meeting",
+"t": "18:00",
+"l": "Goethe Elementary School"
 }
 ]
 }
