@@ -1,37 +1,7 @@
 {
-"generated": "2026-12-10T00:07:16Z",
-"through": "2027-04-08",
+"generated": "2026-12-11T02:39:30Z",
+"through": "2027-04-09",
 "events": [
-{
-"c": "ost",
-"d": "2026-12-02",
-"s": "Extra Band Practice",
-"t": "14:45"
-},
-{
-"c": "ost",
-"d": "2026-12-02",
-"s": "Math Scholars",
-"t": "14:45"
-},
-{
-"c": "ost",
-"d": "2026-12-02",
-"s": "Postcards from the Heart",
-"t": "14:45"
-},
-{
-"c": "ost",
-"d": "2026-12-02",
-"s": "Young Rembrandts - Artistic Explorers (Tuition-Based Vendor)",
-"t": "14:45"
-},
-{
-"c": "sports",
-"d": "2026-12-02",
-"s": "6th/7th/8th Girls Basketball Practice",
-"t": "14:50"
-},
 {
 "c": "ost",
 "d": "2026-12-03",
@@ -569,13 +539,6 @@
 },
 {
 "c": "sports",
-"d": "2027-01-23",
-"s": "7th/8th Boys Basketball Game",
-"t": "11:00",
-"l": "Roberto Clemente Community Academy"
-},
-{
-"c": "sports",
 "d": "2027-01-25",
 "s": "5th/6th Girls Basketball Practice",
 "t": "14:50"
@@ -638,6 +601,13 @@
 "c": "sports",
 "d": "2027-01-30",
 "s": "7th/8th Girls Basketball Game",
+"l": "Roberto Clemente Community Academy"
+},
+{
+"c": "sports",
+"d": "2027-01-30",
+"s": "7th/8th Boys Basketball Game",
+"t": "15:00",
 "l": "Roberto Clemente Community Academy"
 },
 {
