@@ -1,25 +1,7 @@
 {
-"generated": "2026-12-11T02:39:30Z",
-"through": "2027-04-09",
+"generated": "2026-12-12T02:30:04Z",
+"through": "2027-04-10",
 "events": [
-{
-"c": "ost",
-"d": "2026-12-03",
-"s": "Good Food Experience: Cooking & Baking (Tuition-Based Vendor)",
-"t": "14:45"
-},
-{
-"c": "ost",
-"d": "2026-12-03",
-"s": "Let's Play",
-"t": "14:45"
-},
-{
-"c": "sports",
-"d": "2026-12-03",
-"s": "7/8 Boys Basketball Practice",
-"t": "14:50"
-},
 {
 "c": "sports",
 "d": "2026-12-05",
@@ -30,6 +12,13 @@
 "c": "sports",
 "d": "2026-12-05",
 "s": "7th/8th Girls Basketball Game",
+"l": "Roberto Clemente Community Academy"
+},
+{
+"c": "sports",
+"d": "2026-12-05",
+"s": "7th/8th Boys Basketball Game",
+"t": "13:00",
 "l": "Roberto Clemente Community Academy"
 },
 {
@@ -165,33 +154,9 @@
 "t": "14:45"
 },
 {
-"c": "sports",
-"d": "2026-12-14",
-"s": "6th/7th/8th Girls Basketball Practice",
-"t": "14:50"
-},
-{
 "c": "community",
 "d": "2026-12-15",
 "s": "Winter Concert (Kdg, 4th, 5th, 7th and Choir)"
-},
-{
-"c": "ost",
-"d": "2026-12-15",
-"s": "Aventuras en Español",
-"t": "14:45"
-},
-{
-"c": "ost",
-"d": "2026-12-15",
-"s": "Beginning Choir",
-"t": "14:45"
-},
-{
-"c": "ost",
-"d": "2026-12-15",
-"s": "PIANO/KEYBOARD (Tuition-Based Vendor)",
-"t": "14:45"
 },
 {
 "c": "ost",
@@ -375,13 +340,6 @@
 },
 {
 "c": "sports",
-"d": "2027-01-09",
-"s": "7th/8th Girls Basketball Game",
-"t": "12:00",
-"l": "Roberto Clemente Community Academy"
-},
-{
-"c": "sports",
 "d": "2027-01-11",
 "s": "5th/6th Girls Basketball Practice",
 "t": "14:50"
@@ -539,6 +497,13 @@
 },
 {
 "c": "sports",
+"d": "2027-01-23",
+"s": "7th/8th Girls Basketball Game",
+"t": "12:00",
+"l": "Roberto Clemente Community Academy"
+},
+{
+"c": "sports",
 "d": "2027-01-25",
 "s": "5th/6th Girls Basketball Practice",
 "t": "14:50"
@@ -601,13 +566,6 @@
 "c": "sports",
 "d": "2027-01-30",
 "s": "7th/8th Girls Basketball Game",
-"l": "Roberto Clemente Community Academy"
-},
-{
-"c": "sports",
-"d": "2027-01-30",
-"s": "7th/8th Boys Basketball Game",
-"t": "15:00",
 "l": "Roberto Clemente Community Academy"
 },
 {
