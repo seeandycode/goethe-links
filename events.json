@@ -1,37 +1,7 @@
 {
-"generated": "2026-12-16T04:20:33Z",
-"through": "2027-04-14",
+"generated": "2026-12-16T19:28:13Z",
+"through": "2027-04-15",
 "events": [
-{
-"c": "ost",
-"d": "2026-12-08",
-"s": "Aventuras en Español",
-"t": "14:45"
-},
-{
-"c": "ost",
-"d": "2026-12-08",
-"s": "Beginning Choir",
-"t": "14:45"
-},
-{
-"c": "ost",
-"d": "2026-12-08",
-"s": "PIANO/KEYBOARD (Tuition-Based Vendor)",
-"t": "14:45"
-},
-{
-"c": "sports",
-"d": "2026-12-08",
-"s": "Spirit Squad Practice",
-"t": "14:45"
-},
-{
-"c": "sports",
-"d": "2026-12-08",
-"s": "7/8 Boys Basketball Practice",
-"t": "14:50"
-},
 {
 "c": "ost",
 "d": "2026-12-09",
@@ -243,6 +213,13 @@
 },
 {
 "c": "sports",
+"d": "2027-01-09",
+"s": "7th/8th Boys Basketball Game",
+"t": "11:00",
+"l": "Roberto Clemente Community Academy"
+},
+{
+"c": "sports",
 "d": "2027-01-11",
 "s": "5th/6th Girls Basketball Practice",
 "t": "14:50"
@@ -339,6 +316,13 @@
 "l": "UIC Forum, James J. Stukel Towers, 1213 S Halsted St"
 },
 {
+"c": "sports",
+"d": "2027-01-16",
+"s": "7th/8th Girls Basketball Game",
+"t": "14:00",
+"l": "Roberto Clemente Community Academy"
+},
+{
 "c": "ost",
 "d": "2027-01-19",
 "s": "Aventuras en Español",
@@ -396,20 +380,6 @@
 "c": "sports",
 "d": "2027-01-23",
 "s": "7th/8th Girls Basketball Game",
-"l": "Roberto Clemente Community Academy"
-},
-{
-"c": "sports",
-"d": "2027-01-23",
-"s": "7th/8th Boys Basketball Game",
-"t": "11:00",
-"l": "Roberto Clemente Community Academy"
-},
-{
-"c": "sports",
-"d": "2027-01-23",
-"s": "7th/8th Girls Basketball Game",
-"t": "12:00",
 "l": "Roberto Clemente Community Academy"
 },
 {
