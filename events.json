@@ -1,37 +1,7 @@
 {
-"generated": "2026-12-16T19:28:13Z",
-"through": "2027-04-15",
+"generated": "2026-12-17T15:49:50Z",
+"through": "2027-04-16",
 "events": [
-{
-"c": "ost",
-"d": "2026-12-09",
-"s": "Extra Band Practice",
-"t": "14:45"
-},
-{
-"c": "ost",
-"d": "2026-12-09",
-"s": "Math Scholars",
-"t": "14:45"
-},
-{
-"c": "ost",
-"d": "2026-12-09",
-"s": "Postcards from the Heart",
-"t": "14:45"
-},
-{
-"c": "ost",
-"d": "2026-12-09",
-"s": "Young Rembrandts - Artistic Explorers (Tuition-Based Vendor)",
-"t": "14:45"
-},
-{
-"c": "sports",
-"d": "2026-12-09",
-"s": "6th/7th/8th Girls Basketball Practice",
-"t": "14:50"
-},
 {
 "c": "community",
 "d": "2026-12-10",
@@ -98,12 +68,6 @@
 "t": "14:45"
 },
 {
-"c": "ost",
-"d": "2026-12-16",
-"s": "Postcards from the Heart",
-"t": "14:45"
-},
-{
 "c": "sports",
 "d": "2026-12-16",
 "s": "6th/7th/8th Girls Basketball Practice",
@@ -113,12 +77,6 @@
 "c": "ost",
 "d": "2026-12-17",
 "s": "Good Food Experience: Cooking & Baking (Tuition-Based Vendor)",
-"t": "14:45"
-},
-{
-"c": "ost",
-"d": "2026-12-17",
-"s": "Let's Play",
 "t": "14:45"
 },
 {
@@ -170,22 +128,10 @@
 "t": "14:45"
 },
 {
-"c": "ost",
-"d": "2027-01-06",
-"s": "Postcards from the Heart",
-"t": "14:45"
-},
-{
 "c": "sports",
 "d": "2027-01-06",
 "s": "6th/7th/8th Girls Basketball Practice",
 "t": "14:50"
-},
-{
-"c": "ost",
-"d": "2027-01-07",
-"s": "Let's Play",
-"t": "14:45"
 },
 {
 "c": "sports",
@@ -200,6 +146,12 @@
 "t": "14:50"
 },
 {
+"c": "community",
+"d": "2027-01-07",
+"s": "Garden Committee Meeting",
+"t": "15:00"
+},
+{
 "c": "sports",
 "d": "2027-01-09",
 "s": "7th/8th Boys Basketball Game",
@@ -209,13 +161,6 @@
 "c": "sports",
 "d": "2027-01-09",
 "s": "7th/8th Girls Basketball Game",
-"l": "Roberto Clemente Community Academy"
-},
-{
-"c": "sports",
-"d": "2027-01-09",
-"s": "7th/8th Boys Basketball Game",
-"t": "11:00",
 "l": "Roberto Clemente Community Academy"
 },
 {
@@ -255,22 +200,10 @@
 "t": "14:45"
 },
 {
-"c": "ost",
-"d": "2027-01-13",
-"s": "Postcards from the Heart",
-"t": "14:45"
-},
-{
 "c": "sports",
 "d": "2027-01-13",
 "s": "6th/7th/8th Girls Basketball Practice",
 "t": "14:50"
-},
-{
-"c": "ost",
-"d": "2027-01-14",
-"s": "Let's Play",
-"t": "14:45"
 },
 {
 "c": "sports",
@@ -316,13 +249,6 @@
 "l": "UIC Forum, James J. Stukel Towers, 1213 S Halsted St"
 },
 {
-"c": "sports",
-"d": "2027-01-16",
-"s": "7th/8th Girls Basketball Game",
-"t": "14:00",
-"l": "Roberto Clemente Community Academy"
-},
-{
 "c": "ost",
 "d": "2027-01-19",
 "s": "Aventuras en Español",
@@ -347,22 +273,10 @@
 "t": "14:45"
 },
 {
-"c": "ost",
-"d": "2027-01-20",
-"s": "Postcards from the Heart",
-"t": "14:45"
-},
-{
 "c": "sports",
 "d": "2027-01-20",
 "s": "6th/7th/8th Girls Basketball Practice",
 "t": "14:50"
-},
-{
-"c": "ost",
-"d": "2027-01-21",
-"s": "Let's Play",
-"t": "14:45"
 },
 {
 "c": "sports",
@@ -413,22 +327,10 @@
 "t": "14:45"
 },
 {
-"c": "ost",
-"d": "2027-01-27",
-"s": "Postcards from the Heart",
-"t": "14:45"
-},
-{
 "c": "sports",
 "d": "2027-01-27",
 "s": "6th/7th/8th Girls Basketball Practice",
 "t": "14:50"
-},
-{
-"c": "ost",
-"d": "2027-01-28",
-"s": "Let's Play",
-"t": "14:45"
 },
 {
 "c": "sports",
@@ -489,6 +391,12 @@
 "d": "2027-02-04",
 "s": "5th/6th Boys Basketball Practice",
 "t": "14:50"
+},
+{
+"c": "community",
+"d": "2027-02-04",
+"s": "Garden Committee Meeting",
+"t": "15:00"
 },
 {
 "c": "sports",
@@ -682,6 +590,12 @@
 "t": "14:45"
 },
 {
+"c": "community",
+"d": "2027-03-04",
+"s": "Garden Committee Meeting",
+"t": "15:00"
+},
+{
 "c": "ost",
 "d": "2027-03-09",
 "s": "Aventuras en Español",
@@ -765,6 +679,12 @@
 "d": "2027-03-31",
 "s": "Extra Band Practice",
 "t": "14:45"
+},
+{
+"c": "community",
+"d": "2027-04-01",
+"s": "Garden Committee Meeting",
+"t": "15:00"
 },
 {
 "c": "community",
