@@ -1,43 +1,7 @@
 {
-"generated": "2026-12-17T15:49:50Z",
-"through": "2027-04-16",
+"generated": "2026-12-18T15:47:04Z",
+"through": "2027-04-17",
 "events": [
-{
-"c": "community",
-"d": "2026-12-10",
-"s": "Fall Picture Retakes"
-},
-{
-"c": "ost",
-"d": "2026-12-10",
-"s": "Good Food Experience: Cooking & Baking (Tuition-Based Vendor)",
-"t": "14:45"
-},
-{
-"c": "ost",
-"d": "2026-12-10",
-"s": "Let's Play",
-"t": "14:45"
-},
-{
-"c": "sports",
-"d": "2026-12-10",
-"s": "Spirit Squad Practice",
-"t": "14:45"
-},
-{
-"c": "sports",
-"d": "2026-12-10",
-"s": "7/8 Boys Basketball Practice",
-"t": "14:50"
-},
-{
-"c": "community",
-"d": "2026-12-10",
-"s": "LSC Meeting",
-"t": "18:00",
-"l": "Goethe Elementary School"
-},
 {
 "c": "sports",
 "d": "2026-12-12",
