@@ -1,6 +1,6 @@
 {
-"generated": "2026-12-18T15:47:04Z",
-"through": "2027-04-17",
+"generated": "2026-12-19T15:00:04Z",
+"through": "2027-04-18",
 "events": [
 {
 "c": "sports",
@@ -258,6 +258,13 @@
 "c": "sports",
 "d": "2027-01-23",
 "s": "7th/8th Girls Basketball Game",
+"l": "Roberto Clemente Community Academy"
+},
+{
+"c": "sports",
+"d": "2027-01-23",
+"s": "7th/8th Girls Basketball Game",
+"t": "12:00",
 "l": "Roberto Clemente Community Academy"
 },
 {
