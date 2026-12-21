@@ -1,6 +1,6 @@
 {
-"generated": "2026-12-20T15:15:51Z",
-"through": "2027-04-19",
+"generated": "2026-12-21T18:59:55Z",
+"through": "2027-04-20",
 "events": [
 {
 "c": "ost",
@@ -113,6 +113,13 @@
 "c": "sports",
 "d": "2027-01-09",
 "s": "7th/8th Girls Basketball Game",
+"l": "Roberto Clemente Community Academy"
+},
+{
+"c": "sports",
+"d": "2027-01-09",
+"s": "7th/8th Boys Basketball Game",
+"t": "11:00",
 "l": "Roberto Clemente Community Academy"
 },
 {
@@ -305,8 +312,8 @@
 {
 "c": "sports",
 "d": "2027-01-30",
-"s": "7th/8th Boys Basketball Game",
-"t": "15:00",
+"s": "7th/8th Girls Basketball Game",
+"t": "16:00",
 "l": "Roberto Clemente Community Academy"
 },
 {
@@ -699,6 +706,18 @@
 "c": "ost",
 "d": "2027-04-14",
 "s": "Extra Band Practice",
+"t": "14:45"
+},
+{
+"c": "ost",
+"d": "2027-04-20",
+"s": "Aventuras en Español",
+"t": "14:45"
+},
+{
+"c": "ost",
+"d": "2027-04-20",
+"s": "Beginning Choir",
 "t": "14:45"
 }
 ]
