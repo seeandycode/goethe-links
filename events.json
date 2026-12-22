@@ -1,13 +1,7 @@
 {
-"generated": "2026-12-21T18:59:55Z",
-"through": "2027-04-20",
+"generated": "2026-12-22T16:49:17Z",
+"through": "2027-04-21",
 "events": [
-{
-"c": "ost",
-"d": "2026-12-14",
-"s": "Goethe – Chess Club (Tuition-Based Vendor)",
-"t": "14:45"
-},
 {
 "c": "community",
 "d": "2026-12-15",
@@ -113,13 +107,6 @@
 "c": "sports",
 "d": "2027-01-09",
 "s": "7th/8th Girls Basketball Game",
-"l": "Roberto Clemente Community Academy"
-},
-{
-"c": "sports",
-"d": "2027-01-09",
-"s": "7th/8th Boys Basketball Game",
-"t": "11:00",
 "l": "Roberto Clemente Community Academy"
 },
 {
@@ -307,6 +294,13 @@
 "c": "sports",
 "d": "2027-01-30",
 "s": "7th/8th Girls Basketball Game",
+"l": "Roberto Clemente Community Academy"
+},
+{
+"c": "sports",
+"d": "2027-01-30",
+"s": "7th/8th Boys Basketball Game",
+"t": "15:00",
 "l": "Roberto Clemente Community Academy"
 },
 {
@@ -718,6 +712,12 @@
 "c": "ost",
 "d": "2027-04-20",
 "s": "Beginning Choir",
+"t": "14:45"
+},
+{
+"c": "ost",
+"d": "2027-04-21",
+"s": "Extra Band Practice",
 "t": "14:45"
 }
 ]
