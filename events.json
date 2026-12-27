@@ -1,6 +1,6 @@
 {
-"generated": "2026-12-26T15:42:42Z",
-"through": "2027-04-25",
+"generated": "2026-12-27T16:13:05Z",
+"through": "2027-04-26",
 "events": [
 {
 "c": "sports",
@@ -158,6 +158,20 @@
 "s": "Cheer Competition",
 "t": "08:00",
 "l": "UIC Forum, James J. Stukel Towers, 1213 S Halsted St"
+},
+{
+"c": "sports",
+"d": "2027-01-16",
+"s": "7th/8th Boys Basketball Game",
+"t": "13:00",
+"l": "Roberto Clemente Community Academy"
+},
+{
+"c": "sports",
+"d": "2027-01-16",
+"s": "7th/8th Girls Basketball Game",
+"t": "14:00",
+"l": "Roberto Clemente Community Academy"
 },
 {
 "c": "ost",
